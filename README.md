@@ -36,6 +36,8 @@ After installing the extension:
 
 Recording & transcription work without Ollama. Summaries need steps 2–4.
 
+**New user?** See **[docs/SETUP_GUIDE.pdf](docs/SETUP_GUIDE.pdf)** (printable setup guide).
+
 ## Features
 
 - Record **tab audio** (Meet, Zoom, YouTube) or **microphone**
