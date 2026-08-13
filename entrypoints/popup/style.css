@@ -1,0 +1,68 @@
+:root {
+  color-scheme: light dark;
+  --bg: #0f1117;
+  --surface: #1a1d27;
+  --border: #2e3345;
+  --text: #e8eaef;
+  --muted: #8b93a7;
+  --primary: #6366f1;
+  --primary-hover: #818cf8;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  width: 300px;
+}
+
+.popup {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.popup-brand {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.popup-logo {
+  font-size: 28px;
+}
+
+.popup-brand h1 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.popup-brand p {
+  font-size: 11px;
+  color: var(--muted);
+  margin: 2px 0 0;
+}
+
+.popup-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.popup-btn:hover {
+  background: var(--primary-hover);
+}
+
+.popup-hint {
+  font-size: 11px;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.4;
+}
